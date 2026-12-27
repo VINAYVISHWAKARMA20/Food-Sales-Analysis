@@ -1,4 +1,4 @@
-# 🍔 Food Sales, Delivery and Payment Analysis
+# 🍔 Food Sales Analysis
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/MS%20Excel-Data-217346?logo=microsoftexcel&logoColor=white)
