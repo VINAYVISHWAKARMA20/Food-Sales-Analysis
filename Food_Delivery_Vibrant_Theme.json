@@ -1,0 +1,45 @@
+{
+  "name": "Food Delivery Vibrant",
+  "dataColors": [
+    "#FF6B35",
+    "#F7C548",
+    "#2EC4B6",
+    "#3A86FF",
+    "#8338EC",
+    "#FB5607",
+    "#06D6A0",
+    "#EF476F"
+  ],
+  "background": "#FFF9F4",
+  "foreground": "#263238",
+  "tableAccent": "#FF6B35",
+  "good": "#06A77D",
+  "neutral": "#F7C548",
+  "bad": "#EF476F",
+  "maximum": "#FF6B35",
+  "center": "#F7C548",
+  "minimum": "#2EC4B6",
+  "null": "#D9DEE7",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI",
+      "fontSize": 28,
+      "color": "#263238"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#263238"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#263238"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#52616B"
+    }
+  }
+}
